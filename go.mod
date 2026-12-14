@@ -7,7 +7,7 @@ require (
 	github.com/gogo/gateway v1.1.0
 	github.com/grpc-ecosystem/grpc-gateway v1.16.0
 	github.com/jessevdk/go-flags v1.5.0
-	github.com/sirupsen/logrus v1.9.0
+	github.com/sirupsen/logrus v1.9.1
 	go.gazette.dev/core v0.100.1-0.20250509034818-0bfec5851754
 	google.golang.org/grpc v1.65.0
 )
